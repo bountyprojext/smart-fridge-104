@@ -1,0 +1,1 @@
+{"description":"One sentence from a smart fridge to the family group chat at 2 AM.","license":"MIT","name":"smart-fridge-104","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
